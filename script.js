@@ -1,8 +1,4 @@
 "use strict";
-
-/* =========================================================
-   1. PHOTO : affiche les initiales si l'image est introuvable
-   ========================================================= */
 function initPhotoFallback() {
   const photo = document.getElementById("profile-photo");
   const fallback = document.getElementById("photo-fallback");
@@ -12,10 +8,6 @@ function initPhotoFallback() {
     fallback.hidden = false;
   });
 }
-
-/* =========================================================
-   2. BARRES DE COMPÉTENCES : animation à l'apparition
-   ========================================================= */
 function initSkillBars() {
   const bars = document.querySelectorAll(".bar-fill");
 
@@ -35,9 +27,6 @@ function initSkillBars() {
   bars.forEach((bar) => observer.observe(bar));
 }
 
-/* =========================================================
-   3. THÈME CLAIR / SOMBRE (mémorisé dans le navigateur)
-   ========================================================= */
 function initThemeToggle() {
   const button = document.getElementById("theme-toggle");
 
@@ -65,9 +54,6 @@ function initThemeToggle() {
   });
 }
 
-/* =========================================================
-   4. IMPRESSION / EXPORT PDF
-   ========================================================= */
 function initPrintButton() {
   document.getElementById("print-btn").addEventListener("click", () => {
     // Remplit les barres avant l'impression
@@ -78,16 +64,11 @@ function initPrintButton() {
   });
 }
 
-/* =========================================================
-   5. ANNÉE DANS LE PIED DE PAGE
-   ========================================================= */
 function initYear() {
   document.getElementById("year").textContent = new Date().getFullYear();
 }
 
-/* =========================================================
-   INITIALISATION
-   ========================================================= */
+
 document.addEventListener("DOMContentLoaded", () => {
   initPhotoFallback();
   initSkillBars();
