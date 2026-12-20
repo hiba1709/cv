@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV de Hibatollah Ben Aissa – étudiante en Business Intelligence à l'ESEN">
+  <title>CV – Hibatollah Ben Aissa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barre d'actions (masquée à l'impression) -->
+  <div class="toolbar no-print">
+    <button id="theme-toggle" type="button" aria-label="Changer de thème">🌙 Mode sombre</button>
+    <button id="print-btn" type="button">⬇ Télécharger en PDF</button>
+  </div>
+
+  <main class="cv">
+
+    <!-- ===================== COLONNE GAUCHE ===================== -->
+    <aside class="sidebar">
+
+      <div class="photo-wrapper">
+        <img id="profile-photo" src="photo.jpg" alt="Photo de Hibatollah Ben Aissa">
+        <div id="photo-fallback" class="photo-fallback" hidden>HB</div>
+      </div>
+
+      <section class="side-section">
+        <h2>Contact</h2>
+        <ul class="contact-list">
+          <!-- ✏️ Remplace ces valeurs par tes vraies coordonnées -->
+          <li><span class="icon">✉</span> <a href="mailto:ton.email@exemple.com">ton.email@exemple.com</a></li>
+          <li><span class="icon">☎</span> <a href="tel:+21600000000">+216 00 000 000</a></li>
+        </ul>
+      </section>
+
+      <section class="side-section">
+        <h2>Langues</h2>
+        <ul class="languages">
+          <li><strong>Arabe</strong> <span>Langue maternelle</span></li>
+          <li><strong>Français</strong> <span>Courant</span></li>
+          <li><strong>Anglais</strong> <span>Courant</span></li>
+          <li><strong>Italien</strong> <span>Parlé</span></li>
+        </ul>
+      </section>
+
+      <section class="side-section">
+        <h2>Centres d'intérêt</h2>
+        <ul class="tags">
+          <li>🎻 Violon</li>
+          <li>🌱 Écologie</li>
+          <li>💻 Programmation</li>
+        </ul>
+      </section>
+
+    </aside>
+
+    <!-- ===================== COLONNE DROITE ===================== -->
+    <div class="content">
+
+      <header class="header">
+        <h1>Hibatollah <span>Ben Aissa</span></h1>
+        <p class="subtitle">Étudiante en Business Intelligence · ESEN</p>
+      </header>
+
+      <section class="section">
+        <h2>Profil</h2>
+        <p>
+          Étudiante en Business Intelligence à l'École Supérieure de l'Économie Numérique (ESEN),
+          passionnée par la programmation et l'analyse de données. Rigoureuse, curieuse et
+          investie dans la vie associative, je souhaite mettre mes compétences techniques
+          au service de projets concrets et poursuivre mon apprentissage à travers un premier stage.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Formation</h2>
+
+        <article class="timeline-item">
+          <div class="dot"></div>
+          <h3>Licence en Business Intelligence</h3>
+          <p class="place">ESEN – École Supérieure de l'Économie Numérique</p>
+          <p class="period">En cours</p>
+        </article>
+
+        <article class="timeline-item">
+          <div class="dot"></div>
+          <h3>Baccalauréat Tunisien – Section Mathématiques</h3>
+          <p class="place">Tunisie</p>
+        </article>
+      </section>
+
+      <section class="section">
+        <h2>Compétences techniques</h2>
+        <div class="skills">
+
+          <div class="skill">
+            <div class="skill-head"><span>Java</span></div>
+            <div class="bar"><div class="bar-fill" data-level="75"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><span>HTML</span></div>
+            <div class="bar"><div class="bar-fill" data-level="85"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><span>CSS</span></div>
+            <div class="bar"><div class="bar-fill" data-level="80"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><span>JavaScript</span></div>
+            <div class="bar"><div class="bar-fill" data-level="70"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><span>Python</span><small>Notions</small></div>
+            <div class="bar"><div class="bar-fill" data-level="50"></div></div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Expérience professionnelle</h2>
+        <p class="muted">
+          Aucun stage effectué pour le moment. Ouverte aux opportunités de stage d'été
+          pour mettre en pratique mes connaissances.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Vie associative</h2>
+        <article class="timeline-item">
+          <div class="dot"></div>
+          <h3>Membre – Green ESEN Club</h3>
+          <p class="place">ESEN</p>
+          <p>Participation aux activités du club autour de l'écologie et du développement durable.</p>
+        </article>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer no-print">
+    <p>© <span id="year"></span> Hibatollah Ben Aissa – Projet de programmation web</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
